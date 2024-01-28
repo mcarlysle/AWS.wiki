@@ -1,6 +1,6 @@
 AWS Certifications Prep
 
-[AWS Certified Solutions Architect – Associate (SAA-C03)(https://explore.skillbuilder.aws/#) 
+[AWS Certified Solutions Architect – Associate (SAA-C03)](https://explore.skillbuilder.aws/#) 
 
 In this fundamental-level course from Amazon Web Services (AWS), you learn how to assess your preparedness for the [AWS Certified Solutions Architect – Associate (SAA-C03) ](https://aws.amazon.com/certification/certified-solutions-architect-associate/)exam. The AWS Certified Solutions Architect – Associate (SAA-C03) exam showcases knowledge and skills in AWS technology, across a wide range of services. The focus of this certification is on the design of cost and performance optimized solutions, demonstrating a strong understanding of the AWS Well-Architected Framework.
 
